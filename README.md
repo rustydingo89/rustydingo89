@@ -12,6 +12,8 @@ A small FFL/SOT gun and suppressor shop that builds free, open-source tools for 
 
 - **[grok-bot-team-blueprint](https://github.com/rustydingo89/grok-bot-team-blueprint)** — A playbook and starter kit for running a small business with a team of Grok Bots: a chief of staff that batches decisions, specialists with clear limits, and approval rules where the owner signs off on every send, publish and spend. Includes `kb`, a reset-safe shared knowledge base CLI, paste-ready routine prompts, and a harness that tests which cheap checks a local model can take over from Grok.
 
+- **[hound-inventory-demo](https://github.com/rustydingo89/hound-inventory-demo)** — A browser inventory desk for a small gun shop, running entirely on fake data: search a made-up catalog, compare fictional distributors, and hide wholesale numbers in Customer view. Product names and MSRPs are illustrative only; stock, costs, SKUs and UPCs are invented. Live demo: https://rustydingo89.github.io/hound-inventory-demo/.
+
 ## How we build
 
 Each repo has a `BUILT-WITH-GROK.md` that says what Grok did and what it did not. For the plugin, start with [ffl-sot-checkout/BUILT-WITH-GROK.md](https://github.com/rustydingo89/ffl-sot-checkout/blob/main/BUILT-WITH-GROK.md).
