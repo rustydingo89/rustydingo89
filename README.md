@@ -8,7 +8,7 @@ A small FFL/SOT gun and suppressor shop that builds free, open-source tools for 
 
 - **[ffl-lookup](https://github.com/rustydingo89/ffl-lookup)** — A free tool for searching the public ATF FFL list by ZIP, by radius from a ZIP, or by license number, including partial numbers. Use it as a command-line tool with JSON/CSV output, a tiny self-hostable web page, or a Python library. It works from the monthly list you download, bundles no data, and hides street addresses and phones by default.
 
-- **gun-shop MCP servers** — *Coming soon.* Open-source MCP connectors for running a gun shop with Grok Bots, covering ATF FFL list lookup, FastBound (read-only by default), GunBroker, and distributor feeds.
+- **[gun-shop-mcp](https://github.com/rustydingo89/gun-shop-mcp)** — Open-source MCP servers that let Grok Bot or any MCP client help run a small gun shop: search the public ATF FFL list, read a FastBound A&D book, search and manage GunBroker listings, and track distributor stock and price feeds. Every server is read-only by default, previews each write before anything is sent, and keeps home addresses and dealer cost off unless the shop opts in.
 
 - **AI bot team blueprint** — *Coming soon.* A playbook and starter kit for running a small business with a team of Grok Bots.
 
