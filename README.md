@@ -6,6 +6,8 @@ A small FFL/SOT gun and suppressor shop that builds free, open-source tools for 
 
 - **[ffl-sot-checkout](https://github.com/rustydingo89/ffl-sot-checkout)** — A free WooCommerce plugin for FFL/SOT dealers. Conditional NFA and FFL checkout fields appear only when the cart needs them. It includes an ATF dealer picker, state restriction rules you configure, transfer-fee shipping, and optional Grok-powered product flagging. Works with block and classic checkout, and is HPOS-compatible.
 
+- **[ffl-lookup](https://github.com/rustydingo89/ffl-lookup)** — A free tool for searching the public ATF FFL list by ZIP, by radius from a ZIP, or by license number, including partial numbers. Use it as a command-line tool with JSON/CSV output, a tiny self-hostable web page, or a Python library. It works from the monthly list you download, bundles no data, and hides street addresses and phones by default.
+
 - **gun-shop MCP servers** — *Coming soon.* Open-source MCP connectors for running a gun shop with Grok Bots, covering ATF FFL list lookup, FastBound (read-only by default), GunBroker, and distributor feeds.
 
 - **AI bot team blueprint** — *Coming soon.* A playbook and starter kit for running a small business with a team of Grok Bots.
