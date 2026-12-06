@@ -1,6 +1,8 @@
 # rustydingo89
 
-A small FFL/SOT gun and suppressor shop that builds free, open-source tools for other small dealers. Everything here was built with Grok: Grok Build cloud agents, the Grok API, and Grok Bot.
+I run a new, one-person FFL/SOT shop in Wisconsin. Starting out, the hardest part wasn't the guns. It was finding the hours to keep up with compliance and sort through a dozen wholesalers' catalogs, pricing and stock. The software that would have helped ran thousands of dollars, and that didn't fit a new shop's revenue.
+
+So I built the tools I needed with a team of Grok bots: FFL and NFA checkout rules, dealer lookups, inventory search, and distributor feed tools. They save me time, cut down on mistakes, and let me serve my customers better. Everything here is free and open source so other new dealers don't have to start from scratch. All of it was built with Grok: Grok Build cloud agents, the Grok API, and Grok Bot.
 
 ## Projects
 
