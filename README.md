@@ -10,7 +10,7 @@ A small FFL/SOT gun and suppressor shop that builds free, open-source tools for 
 
 - **[gun-shop-mcp](https://github.com/rustydingo89/gun-shop-mcp)** — Open-source MCP servers that let Grok Bot or any MCP client help run a small gun shop: search the public ATF FFL list, read a FastBound A&D book, search and manage GunBroker listings, and track distributor stock and price feeds. Every server is read-only by default, previews each write before anything is sent, and keeps home addresses and dealer cost off unless the shop opts in.
 
-- **AI bot team blueprint** — *Coming soon.* A playbook and starter kit for running a small business with a team of Grok Bots.
+- **[grok-bot-team-blueprint](https://github.com/rustydingo89/grok-bot-team-blueprint)** — A playbook and starter kit for running a small business with a team of Grok Bots: a chief of staff that batches decisions, specialists with clear limits, and approval rules where the owner signs off on every send, publish and spend. Includes `kb`, a reset-safe shared knowledge base CLI, paste-ready routine prompts, and a harness that tests which cheap checks a local model can take over from Grok.
 
 ## How we build
 
