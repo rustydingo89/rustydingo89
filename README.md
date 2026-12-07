@@ -16,6 +16,8 @@ So I built the tools I needed with a team of Grok bots: FFL and NFA checkout rul
 
 - **[hound-inventory-demo](https://github.com/rustydingo89/hound-inventory-demo)** — A browser inventory desk for a small gun shop, running entirely on fake data: search a made-up catalog, compare fictional distributors, and hide wholesale numbers in Customer view. Product names and MSRPs are illustrative only; stock, costs, SKUs and UPCs are invented. Live demo: https://rustydingo89.github.io/hound-inventory-demo/.
 
+- **[ffl-counter-pos](https://github.com/rustydingo89/ffl-counter-pos)** — A free counter point-of-sale for a small FFL, made for one iPad and a small computer in the back. Scan or search, sales tax and state rules from a config file (Wisconsin example included), cash and test-mode cards, and a transfer checklist (4473, ID, age, NICS, state check or Form 4) that holds every gun sale until it clears. Cards on held sales are authorized only and charged on release. It writes A&D disposition drafts and an end-of-day summary, and never writes to your book or books. Not legal advice.
+
 ## How we build
 
 Each repo has a `BUILT-WITH-GROK.md` that says what Grok did and what it did not. For the plugin, start with [ffl-sot-checkout/BUILT-WITH-GROK.md](https://github.com/rustydingo89/ffl-sot-checkout/blob/main/BUILT-WITH-GROK.md).
